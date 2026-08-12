@@ -1,0 +1,3 @@
+project:churn customers prediction analysis based on given dataset.
+goal:to predict whether a customer will leave a company or not.
+dataset:churn.csv 
